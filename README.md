@@ -1,1 +1,6 @@
 # INDIA-S-MALNUTRITION-PUBLIC-HEALTH-ANALYSIS
+
+India faces one of the world's most complex nutrition and public health challenges — a simultaneous crisis of undernutrition, micronutrient deficiency, and rising obesity, playing out at vastly different rates across its 34 states and union territories. The National Family Health Survey-5 (NFHS-5), conducted between 2019 and 2021 by the International Institute for Population Sciences (IIPS) under the Ministry of Health and Family Welfare, provides the most comprehensive district-level data on India's health and nutritional status, covering 636,699 households, 724,115 women, and 101,839 men across 707 districts.
+
+This report presents an Exploratory Visual Analysis (EDA) of the NFHS-5 dataset, sourced from the National Data & Analytics Platform (NDAP) of NITI Aayog. Using Tableau as the primary visualization tool, this analysis investigates three central research questions relating to child malnutrition, anaemia prevalence, and the emerging double burden of malnutrition among women. Each question is explored across two phases — a structural overview of data shape and distribution, followed by targeted visual investigation — culminating in an interactive Tableau dashboard.
+
